@@ -1,0 +1,7 @@
+# Retain the source bytes that were used in the archived run.
+/baseline/** -text
+/enhanced/** -text
+*.md text eol=lf
+*.py text eol=lf
+*.patch text eol=lf
+*.png binary

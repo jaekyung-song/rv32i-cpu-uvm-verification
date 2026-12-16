@@ -1,0 +1,22 @@
+Selected original compilation lines (not full tool output).
+
+Parsing design file './rtl/pkg/rv32i_pkg.sv'
+Parsing design file './rtl/control_unit.sv'
+Parsing design file './rtl/datapath.sv'
+Parsing included file './rtl/define.svh'.
+Parsing design file './rtl/instruction_rom.sv'
+Parsing design file './rtl/apb_requester.sv'
+Parsing design file './rtl/apb_bram.sv'
+Parsing design file './rtl/APB_GPI.sv'
+Parsing design file './rtl/APB_GPO.sv'
+Parsing design file './rtl/APB_GPIO.sv'
+Parsing design file './rtl/rv32i_cpu.sv'
+Parsing design file './tb/tb_rv32i.sv'
+Parsing design file './tb/tb_rv32i_uvm.sv'
+Parsing included file './tb/rv32i_x0_test.svh'.
+Parsing included file './tb/rv32i_boundary_test.svh'.
+       tb_rv32i_uvm
+TimeScale is 1 ns / 1 ps
+.././build/simv up to date
+CPU time: 7.766 seconds to compile + .194 seconds to elab + .339 seconds to link
+Verdi KDB elaboration done and the database successfully generated

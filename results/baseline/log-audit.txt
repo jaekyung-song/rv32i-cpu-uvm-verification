@@ -1,0 +1,8 @@
+Offline audit of uploaded full simulation.log, 2026-12-16 run
+Scoreboard PASS rows: 200000
+Unique transaction indices: 200000 (1..200000)
+Sequence rows: 200000
+Monitor rows: 200000
+Sequence / Monitor / Scoreboard ordered mnemonic+instruction-code equality: PASS
+Unique instruction types: 19
+Scope: log-level comparison only, not an in-simulation independent random scoreboard.

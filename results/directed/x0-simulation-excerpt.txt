@@ -1,0 +1,41 @@
+Filtered original log: all checker cases, relevant scoreboard/coverage and report lines.
+
+UVM_INFO ./tb/rv32i_x0_test.svh(128) @ 56000: uvm_test_top.X0_CHECKER [X0_CHECK] TC01 PASS code=00100013 alu=00000001 rd=00000000
+UVM_INFO ./tb/rv32i_x0_test.svh(128) @ 86000: uvm_test_top.X0_CHECKER [X0_CHECK] TC02 PASS code=00000293 alu=00000000 rd=00000000
+UVM_INFO ./tb/rv32i_x0_test.svh(128) @ 236000: uvm_test_top.X0_CHECKER [X0_CHECK] TC03 PASS code=00208033 alu=23456789 rd=00000000
+UVM_INFO ./tb/rv32i_x0_test.svh(128) @ 266000: uvm_test_top.X0_CHECKER [X0_CHECK] TC04 PASS code=00000333 alu=00000000 rd=00000000
+UVM_INFO ./tb/rv32i_x0_test.svh(128) @ 356000: uvm_test_top.X0_CHECKER [X0_CHECK] TC05 PASS code=000083b3 alu=12345678 rd=12345678
+UVM_INFO ./tb/rv32i_x0_test.svh(128) @ 386000: uvm_test_top.X0_CHECKER [X0_CHECK] TC06 PASS code=fff00413 alu=ffffffff rd=ffffffff
+UVM_INFO ./tb/rv32i_x0_test.svh(183) @ 407000: uvm_test_top [X0_RESULT] X0 DIRECTED TEST: 6/6 PASS
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1020) @ 407000: uvm_test_top.ENV.COV [COV] *************** COVERAGE RESULT ***************
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1025) @ 407000: uvm_test_top.ENV.COV [COV] Overall = 7.95%
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1033) @ 407000: uvm_test_top.ENV.COV [COV] **************** R-TYPE ****************
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1038) @ 407000: uvm_test_top.ENV.COV [COV] R-Type = 10.00%
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1046) @ 407000: uvm_test_top.ENV.COV [COV] R-Type rs1 = 0.62%
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1054) @ 407000: uvm_test_top.ENV.COV [COV] R-Type rs2 = 0.62%
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1062) @ 407000: uvm_test_top.ENV.COV [COV] R-Type Operation = 0.03%
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1070) @ 407000: uvm_test_top.ENV.COV [COV] R-Type rd = 0.94%
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1078) @ 407000: uvm_test_top.ENV.COV [COV] R-Type Shift = 0.00%
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1086) @ 407000: uvm_test_top.ENV.COV [COV] **************** I-TYPE ****************
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1091) @ 407000: uvm_test_top.ENV.COV [COV] I-Type = 11.11%
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1099) @ 407000: uvm_test_top.ENV.COV [COV] I-Type rs1 = 0.35%
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1107) @ 407000: uvm_test_top.ENV.COV [COV] I-Type rd = 1.04%
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1115) @ 407000: uvm_test_top.ENV.COV [COV] I-Type Immediate = 100.00%
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1123) @ 407000: uvm_test_top.ENV.COV [COV] I-Type Shift = 0.00%
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1131) @ 407000: uvm_test_top.ENV.COV [COV] ****************************************
+UVM_INFO ./tb/tb_rv32i_uvm.sv(865) @ 407000: uvm_test_top.ENV.SCB [SCB] PASS = 6
+UVM_INFO ./tb/tb_rv32i_uvm.sv(873) @ 407000: uvm_test_top.ENV.SCB [SCB] FAIL = 0
+UVM_INFO :   42
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+[COV]    16
+[MON]     6
+[RNTST]     1
+[SCB]    10
+[TEST_DONE]     1
+[X0_CHECK]     6
+[X0_RESULT]     1
+Time: 407000 ps
+CPU Time:      0.200 seconds;       Data structure size:   0.6Mb
+Wed Dec 16 13:45:04 2026

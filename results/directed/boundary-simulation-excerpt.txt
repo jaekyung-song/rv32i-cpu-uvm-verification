@@ -1,0 +1,69 @@
+Filtered original log: all checker cases, relevant scoreboard/coverage and report lines.
+
+UVM_INFO ./tb/rv32i_boundary_test.svh(358) @ 176000: uvm_test_top.BOUNDARY_CHECKER [BOUNDARY_CHECK] TC01_ADD PASS code=002081b3 expected=80000000 actual=80000000
+UVM_INFO ./tb/rv32i_boundary_test.svh(358) @ 326000: uvm_test_top.BOUNDARY_CHECKER [BOUNDARY_CHECK] TC02_ADD PASS code=002081b3 expected=00000000 actual=00000000
+UVM_INFO ./tb/rv32i_boundary_test.svh(358) @ 476000: uvm_test_top.BOUNDARY_CHECKER [BOUNDARY_CHECK] TC03_SUB PASS code=402081b3 expected=ffffffff actual=ffffffff
+UVM_INFO ./tb/rv32i_boundary_test.svh(358) @ 626000: uvm_test_top.BOUNDARY_CHECKER [BOUNDARY_CHECK] TC04_SUB PASS code=402081b3 expected=7fffffff actual=7fffffff
+UVM_INFO ./tb/rv32i_boundary_test.svh(358) @ 716000: uvm_test_top.BOUNDARY_CHECKER [BOUNDARY_CHECK] TC05_ADDI PASS code=80008193 expected=fffff800 actual=fffff800
+UVM_INFO ./tb/rv32i_boundary_test.svh(358) @ 806000: uvm_test_top.BOUNDARY_CHECKER [BOUNDARY_CHECK] TC06_ADDI PASS code=7ff08193 expected=000007ff actual=000007ff
+UVM_INFO ./tb/rv32i_boundary_test.svh(358) @ 896000: uvm_test_top.BOUNDARY_CHECKER [BOUNDARY_CHECK] TC07_ADDI PASS code=00108193 expected=80000000 actual=80000000
+UVM_INFO ./tb/rv32i_boundary_test.svh(358) @ 1046000: uvm_test_top.BOUNDARY_CHECKER [BOUNDARY_CHECK] TC08_SLL PASS code=002091b3 expected=80000000 actual=80000000
+UVM_INFO ./tb/rv32i_boundary_test.svh(358) @ 1196000: uvm_test_top.BOUNDARY_CHECKER [BOUNDARY_CHECK] TC09_SLL PASS code=002091b3 expected=80000000 actual=80000000
+UVM_INFO ./tb/rv32i_boundary_test.svh(358) @ 1346000: uvm_test_top.BOUNDARY_CHECKER [BOUNDARY_CHECK] TC10_SRL PASS code=0020d1b3 expected=00000001 actual=00000001
+UVM_INFO ./tb/rv32i_boundary_test.svh(358) @ 1496000: uvm_test_top.BOUNDARY_CHECKER [BOUNDARY_CHECK] TC11_SRL PASS code=0020d1b3 expected=80000000 actual=80000000
+UVM_INFO ./tb/rv32i_boundary_test.svh(358) @ 1646000: uvm_test_top.BOUNDARY_CHECKER [BOUNDARY_CHECK] TC12_SRA PASS code=4020d1b3 expected=ffffffff actual=ffffffff
+UVM_INFO ./tb/rv32i_boundary_test.svh(358) @ 1796000: uvm_test_top.BOUNDARY_CHECKER [BOUNDARY_CHECK] TC13_SRA PASS code=4020d1b3 expected=00000000 actual=00000000
+UVM_INFO ./tb/rv32i_boundary_test.svh(358) @ 1886000: uvm_test_top.BOUNDARY_CHECKER [BOUNDARY_CHECK] TC14_SLLI PASS code=01f09193 expected=80000000 actual=80000000
+UVM_INFO ./tb/rv32i_boundary_test.svh(358) @ 1976000: uvm_test_top.BOUNDARY_CHECKER [BOUNDARY_CHECK] TC15_SLLI PASS code=00009193 expected=aaaaaaaa actual=aaaaaaaa
+UVM_INFO ./tb/rv32i_boundary_test.svh(358) @ 2066000: uvm_test_top.BOUNDARY_CHECKER [BOUNDARY_CHECK] TC16_SRLI PASS code=01f0d193 expected=00000001 actual=00000001
+UVM_INFO ./tb/rv32i_boundary_test.svh(358) @ 2156000: uvm_test_top.BOUNDARY_CHECKER [BOUNDARY_CHECK] TC17_SRLI PASS code=0000d193 expected=80000000 actual=80000000
+UVM_INFO ./tb/rv32i_boundary_test.svh(358) @ 2246000: uvm_test_top.BOUNDARY_CHECKER [BOUNDARY_CHECK] TC18_SRAI PASS code=41f0d193 expected=ffffffff actual=ffffffff
+UVM_INFO ./tb/rv32i_boundary_test.svh(358) @ 2336000: uvm_test_top.BOUNDARY_CHECKER [BOUNDARY_CHECK] TC19_SRAI PASS code=4000d193 expected=80000000 actual=80000000
+UVM_INFO ./tb/rv32i_boundary_test.svh(358) @ 2426000: uvm_test_top.BOUNDARY_CHECKER [BOUNDARY_CHECK] TC20_SRAI PASS code=41f0d193 expected=00000000 actual=00000000
+UVM_INFO ./tb/rv32i_boundary_test.svh(358) @ 2576000: uvm_test_top.BOUNDARY_CHECKER [BOUNDARY_CHECK] TC21_SLT PASS code=0020a1b3 expected=00000001 actual=00000001
+UVM_INFO ./tb/rv32i_boundary_test.svh(358) @ 2726000: uvm_test_top.BOUNDARY_CHECKER [BOUNDARY_CHECK] TC22_SLT PASS code=0020a1b3 expected=00000000 actual=00000000
+UVM_INFO ./tb/rv32i_boundary_test.svh(358) @ 2876000: uvm_test_top.BOUNDARY_CHECKER [BOUNDARY_CHECK] TC23_SLTU PASS code=0020b1b3 expected=00000000 actual=00000000
+UVM_INFO ./tb/rv32i_boundary_test.svh(358) @ 3026000: uvm_test_top.BOUNDARY_CHECKER [BOUNDARY_CHECK] TC24_SLTU PASS code=0020b1b3 expected=00000001 actual=00000001
+UVM_INFO ./tb/rv32i_boundary_test.svh(358) @ 3116000: uvm_test_top.BOUNDARY_CHECKER [BOUNDARY_CHECK] TC25_SLTI PASS code=fff0a193 expected=00000001 actual=00000001
+UVM_INFO ./tb/rv32i_boundary_test.svh(358) @ 3206000: uvm_test_top.BOUNDARY_CHECKER [BOUNDARY_CHECK] TC26_SLTI PASS code=fff0a193 expected=00000000 actual=00000000
+UVM_INFO ./tb/rv32i_boundary_test.svh(358) @ 3296000: uvm_test_top.BOUNDARY_CHECKER [BOUNDARY_CHECK] TC27_SLTIU PASS code=fff0b193 expected=00000001 actual=00000001
+UVM_INFO ./tb/rv32i_boundary_test.svh(358) @ 3386000: uvm_test_top.BOUNDARY_CHECKER [BOUNDARY_CHECK] TC28_SLTIU PASS code=fff0b193 expected=00000000 actual=00000000
+UVM_INFO ./tb/rv32i_boundary_test.svh(358) @ 3536000: uvm_test_top.BOUNDARY_CHECKER [BOUNDARY_CHECK] TC29_AND PASS code=0020f1b3 expected=00000000 actual=00000000
+UVM_INFO ./tb/rv32i_boundary_test.svh(358) @ 3686000: uvm_test_top.BOUNDARY_CHECKER [BOUNDARY_CHECK] TC30_OR PASS code=0020e1b3 expected=80000001 actual=80000001
+UVM_INFO ./tb/rv32i_boundary_test.svh(358) @ 3836000: uvm_test_top.BOUNDARY_CHECKER [BOUNDARY_CHECK] TC31_XOR PASS code=0020c1b3 expected=00000000 actual=00000000
+UVM_INFO ./tb/rv32i_boundary_test.svh(358) @ 3926000: uvm_test_top.BOUNDARY_CHECKER [BOUNDARY_CHECK] TC32_ANDI PASS code=8000f193 expected=fffff800 actual=fffff800
+UVM_INFO ./tb/rv32i_boundary_test.svh(358) @ 4016000: uvm_test_top.BOUNDARY_CHECKER [BOUNDARY_CHECK] TC33_ORI PASS code=7ff0e193 expected=000007ff actual=000007ff
+UVM_INFO ./tb/rv32i_boundary_test.svh(358) @ 4106000: uvm_test_top.BOUNDARY_CHECKER [BOUNDARY_CHECK] TC34_XORI PASS code=fff0c193 expected=55555555 actual=55555555
+UVM_INFO ./tb/rv32i_boundary_test.svh(420) @ 4127000: uvm_test_top [BOUNDARY_RESULT] BOUNDARY DIRECTED TEST: 34/34 PASS
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1020) @ 4127000: uvm_test_top.ENV.COV [COV] *************** COVERAGE RESULT ***************
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1025) @ 4127000: uvm_test_top.ENV.COV [COV] Overall = 26.10%
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1033) @ 4127000: uvm_test_top.ENV.COV [COV] **************** R-TYPE ****************
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1038) @ 4127000: uvm_test_top.ENV.COV [COV] R-Type = 100.00%
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1046) @ 4127000: uvm_test_top.ENV.COV [COV] R-Type rs1 = 3.12%
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1054) @ 4127000: uvm_test_top.ENV.COV [COV] R-Type rs2 = 3.12%
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1062) @ 4127000: uvm_test_top.ENV.COV [COV] R-Type Operation = 0.10%
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1070) @ 4127000: uvm_test_top.ENV.COV [COV] R-Type rd = 3.12%
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1078) @ 4127000: uvm_test_top.ENV.COV [COV] R-Type Shift = 5.21%
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1086) @ 4127000: uvm_test_top.ENV.COV [COV] **************** I-TYPE ****************
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1091) @ 4127000: uvm_test_top.ENV.COV [COV] I-Type = 100.00%
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1099) @ 4127000: uvm_test_top.ENV.COV [COV] I-Type rs1 = 3.12%
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1107) @ 4127000: uvm_test_top.ENV.COV [COV] I-Type rd = 3.12%
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1115) @ 4127000: uvm_test_top.ENV.COV [COV] I-Type Immediate = 66.67%
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1123) @ 4127000: uvm_test_top.ENV.COV [COV] I-Type Shift = 6.25%
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1131) @ 4127000: uvm_test_top.ENV.COV [COV] ****************************************
+UVM_INFO ./tb/tb_rv32i_uvm.sv(865) @ 4127000: uvm_test_top.ENV.SCB [SCB] PASS = 34
+UVM_INFO ./tb/tb_rv32i_uvm.sv(873) @ 4127000: uvm_test_top.ENV.SCB [SCB] FAIL = 0
+UVM_INFO :  126
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+[BOUNDARY_CHECK]    34
+[BOUNDARY_RESULT]     1
+[COV]    16
+[MON]    34
+[RNTST]     1
+[SCB]    38
+[TEST_DONE]     1
+Time: 4127000 ps
+CPU Time:      0.210 seconds;       Data structure size:   0.6Mb
+Wed Dec 16 13:59:35 2026

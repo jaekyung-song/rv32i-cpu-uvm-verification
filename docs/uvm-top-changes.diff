@@ -1,0 +1,26 @@
+--- baseline/tb/tb_rv32i_uvm.sv
++++ enhanced/tb/tb_rv32i_uvm.sv
+@@ -1177,6 +1177,10 @@
+         phase.drop_objection(this);
+     endtask
+ endclass
++
++`include "./tb/rv32i_x0_test.svh"
++
++`include "./tb/rv32i_boundary_test.svh"
+ 
+ module tb_rv32i_uvm;
+     logic clk = 0;
+@@ -1233,6 +1237,11 @@
+     end
+     initial begin
+         uvm_config_db#(virtual rv32i_if)::set(null, "*", "r_if", r_if);
+-        run_test("rv32i_test");
++        if ($test$plusargs("BOUNDARY_TEST"))
++            run_test("rv32i_boundary_test");
++        else if ($test$plusargs("X0_TEST"))
++            run_test("rv32i_x0_test");
++        else
++            run_test("rv32i_test");
+     end
+ endmodule

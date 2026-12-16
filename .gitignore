@@ -1,0 +1,19 @@
+# Synopsys generated output (keep source and curated result excerpts only)
+**/build/
+**/csrc/
+**/simv
+**/simv.daidir/
+**/*.vdb/
+**/VerdiLog/
+**/verdiLog/
+**/novas*
+**/ucli.key
+**/vc_hdrs.h
+**/*.fsdb
+**/*.vpd
+**/*.vcd
+**/*.log
+**/*.tar.gz
+**/*.zip
+**/__pycache__/
+work/

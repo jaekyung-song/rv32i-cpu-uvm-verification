@@ -1,0 +1,13 @@
+reported_metric,coverage_percent
+Overall,100.00
+R-Type,100.00
+R-Type rs1,100.00
+R-Type rs2,100.00
+R-Type Operation,100.00
+R-Type rd,100.00
+R-Type Shift,100.00
+I-Type,100.00
+I-Type rs1,100.00
+I-Type rd,100.00
+I-Type Immediate,100.00
+I-Type Shift,100.00

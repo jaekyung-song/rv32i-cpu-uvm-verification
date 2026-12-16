@@ -1,0 +1,20 @@
+path,submission_vs_baseline,baseline_sha256
+rtl/apb_bram.sv,byte-identical,6811dd404046f7777fa4310f4b9be3ba7f9037e237c856073ff23351d1a61a3c
+rtl/APB_GPI.sv,line endings / final newline only,1301d22a72ab509fb4c11612a3d1b199a0c6a5b24e4df6a0aa5242c232ed975b
+rtl/APB_GPIO.sv,line endings / final newline only,30df3c5e761f6191e84f8baf55355fa9eadf4d3e9430efc625dd967c15e4f14e
+rtl/APB_GPO.sv,line endings / final newline only,0361d7d62f79ed8c0eedfa98cd2677749600a920d3eca09fe3c90b2ac0813b14
+rtl/apb_requester.sv,byte-identical,6a098fcd24b34016e2ee32b67db95a84356ea5d954f774a0579a99fc68e1232e
+rtl/control_unit.sv,line endings / final newline only,1442e2d56105ec58502d90d41e58d2f6022ac78668cc68176c3350ab2b884952
+rtl/data_memory.sv,line endings / final newline only,462911480cc1887c573a7b646d6cc72220668695d9c33c8eb5c64bfc93683f16
+rtl/datapath.sv,byte-identical,103ef7a9df7e748fa1c11afa6836c4117ef632f6c93a0932e33f724284df40ab
+rtl/define.svh,line endings / final newline only,6eb517c600b9f3b6f0095f8c899fe74caab8c26c0154aa7969d4bf160e97b275
+rtl/instruction_rom.sv,line endings / final newline only,ce6d21513796bb28b634eecde3a0d22f15a5860a0365efb9f6e2245ca554d0c0
+rtl/pkg/rv32i_pkg.sv,line endings / final newline only,f6a2fbc171bcfcdbc5a1f99ab01cd7edeb1c9fb61878e6cb5f2756e2dc06e2e9
+rtl/rom_code.mem,line endings / final newline only,a9bb5cf28d5ee75db69862a95fcab593909ed0493f0516e34f8a7f1b69d16b28
+rtl/rom_code_apb_gpio.mem,line endings / final newline only,8beb36a316bfe577fbc7476c30b2f925a143a516f89949a5f200679faa128355
+rtl/rom_code_apb_ram.mem,byte-identical,93c1866bc7b4c083548c911f92b8d984f9b97e561fb327aa1325882fdc66e1d6
+rtl/rom_code_ex1.mem,line endings / final newline only,771ae54416cdf441100c26fe78e8734440e863b985df2e1a1badec3a54aec77c
+rtl/rom_code_ex2.mem,line endings / final newline only,3d6cb5e6342a381eb8b16ba6b65eaea857951a33a8ec2890758b6314a2bcee56
+rtl/rv32i_cpu.sv,line endings / final newline only,175835bb6d6baf76b6c0280daa95b5a1ef0d6b6dcb88b826455c3e325ee2f27a
+tb/tb_rv32i.sv,line endings / final newline only,4394a1d96c124876e2764b57ae61d5bbdeb329abc57aa322be5a9172c7b8c0dc
+tb/tb_rv32i_uvm.sv,line endings / final newline only,361665e3b6e0268a657a74854d0c3959c02905ac24c911274d4ff137d03ad968

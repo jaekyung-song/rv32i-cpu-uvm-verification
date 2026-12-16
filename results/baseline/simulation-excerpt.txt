@@ -1,0 +1,41 @@
+Selected original transaction lines and report lines (not full log).
+
+UVM_INFO ./tb/tb_rv32i_uvm.sv(832) @ 116000: uvm_test_top.ENV.SCB [SCB] [1] PASS | I-TYPE XORI | code=72ae4993 | imm[11:0]=72a rs1=x28 funct3=100 rd=x19 opcode=0010011 | rs1_data=2b9daafb imm_extend=0000072a | alu_control=0100 alu_result=2b9dadd1 rd_data=2b9dadd1
+UVM_INFO ./tb/tb_rv32i_uvm.sv(832) @ 206000: uvm_test_top.ENV.SCB [SCB] [2] PASS | I-TYPE ADDI | code=a9cd8213 | imm[11:0]=a9c rs1=x27 funct3=000 rd=x4 opcode=0010011 | rs1_data=319bbbf3 imm_extend=fffffa9c | alu_control=0000 alu_result=319bb68f rd_data=319bb68f
+UVM_INFO ./tb/tb_rv32i_uvm.sv(832) @ 296000: uvm_test_top.ENV.SCB [SCB] [3] PASS | I-TYPE ANDI | code=5d25fa93 | imm[11:0]=5d2 rs1=x11 funct3=111 rd=x21 opcode=0010011 | rs1_data=cfa8c75f imm_extend=000005d2 | alu_control=0111 alu_result=00000552 rd_data=00000552
+UVM_INFO ./tb/tb_rv32i_uvm.sv(787) @ 446000: uvm_test_top.ENV.SCB [SCB] [4] PASS | R-TYPE ADD | code=01be0133 | funct7=0000000 rs2=x27 rs1=x28 funct3=000 rd=x2 opcode=0110011 | rs1_data=0bbdfccd rs2_data=a5dc5152 | alu_control=0000 alu_result=b19a4e1f rd_data=b19a4e1f
+UVM_INFO ./tb/tb_rv32i_uvm.sv(810) @ 686000: uvm_test_top.ENV.SCB [SCB] [6] PASS | I-TYPE SRLI | code=010a5893 | imm[11:5]=0000000 shamt=16 rs1=x20 funct3=101 rd=x17 opcode=0010011 | rs1_data=7f6fde55 | alu_control=0101 alu_result=00007f6f rd_data=00007f6f
+UVM_INFO ./tb/tb_rv32i_uvm.sv(810) @ 59456000: uvm_test_top.ENV.SCB [SCB] [515] PASS | I-TYPE SRAI | code=41f5df93 | imm[11:5]=0100000 shamt=31 rs1=x11 funct3=101 rd=x31 opcode=0010011 | rs1_data=b5827f9a | alu_control=1101 alu_result=ffffffff rd_data=ffffffff
+UVM_INFO ./tb/tb_rv32i_uvm.sv(832) @ 23246726000: uvm_test_top.ENV.SCB [SCB] [200000] PASS | I-TYPE SLTI | code=9549af93 | imm[11:0]=954 rs1=x19 funct3=010 rd=x31 opcode=0010011 | rs1_data=14a409ee imm_extend=fffff954 | alu_control=0010 alu_result=00000000 rd_data=00000000
+
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1020) @ 23246747000: uvm_test_top.ENV.COV [COV] *************** COVERAGE RESULT ***************
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1025) @ 23246747000: uvm_test_top.ENV.COV [COV] Overall = 100.00%
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1033) @ 23246747000: uvm_test_top.ENV.COV [COV] **************** R-TYPE ****************
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1038) @ 23246747000: uvm_test_top.ENV.COV [COV] R-Type = 100.00%
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1046) @ 23246747000: uvm_test_top.ENV.COV [COV] R-Type rs1 = 100.00%
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1054) @ 23246747000: uvm_test_top.ENV.COV [COV] R-Type rs2 = 100.00%
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1062) @ 23246747000: uvm_test_top.ENV.COV [COV] R-Type Operation = 100.00%
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1070) @ 23246747000: uvm_test_top.ENV.COV [COV] R-Type rd = 100.00%
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1078) @ 23246747000: uvm_test_top.ENV.COV [COV] R-Type Shift = 100.00%
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1086) @ 23246747000: uvm_test_top.ENV.COV [COV] **************** I-TYPE ****************
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1091) @ 23246747000: uvm_test_top.ENV.COV [COV] I-Type = 100.00%
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1099) @ 23246747000: uvm_test_top.ENV.COV [COV] I-Type rs1 = 100.00%
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1107) @ 23246747000: uvm_test_top.ENV.COV [COV] I-Type rd = 100.00%
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1115) @ 23246747000: uvm_test_top.ENV.COV [COV] I-Type Immediate = 100.00%
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1123) @ 23246747000: uvm_test_top.ENV.COV [COV] I-Type Shift = 100.00%
+UVM_INFO ./tb/tb_rv32i_uvm.sv(1131) @ 23246747000: uvm_test_top.ENV.COV [COV] ****************************************
+UVM_INFO ./tb/tb_rv32i_uvm.sv(865) @ 23246747000: uvm_test_top.ENV.SCB [SCB] PASS = 200000
+UVM_INFO ./tb/tb_rv32i_uvm.sv(873) @ 23246747000: uvm_test_top.ENV.SCB [SCB] FAIL = 0
+UVM_INFO :600023
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+[COV]    16
+[MON] 200000
+[RNTST]     1
+[SCB] 200004
+[SEQ] 200000
+[TEST_DONE]     1
+Time: 23246747000 ps
+CPU Time:     53.340 seconds;       Data structure size:   0.6Mb
+Wed Dec 16 13:01:18 2026
