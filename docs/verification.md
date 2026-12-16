@@ -46,7 +46,7 @@ Baseline 로그 전체의 200,000개 Sequence/Monitor/Scoreboard 명령어 종�
 
 TC03(236,000ps)에서 쓰기 시도 이후 TC04(266,000ps)의 두 읽기 경로가 0임을 확인했습니다. rd=x0인 행의 `rd_data` 자체는 원본 TB에서 0으로 처리된 값이므로 독립적인 물리 레지스터 관측값으로 해석하지 않습니다. x0은 별도 저장공간을 갖지 않는 RTL 구조입니다.
 
-[파형](waveforms/x0.png) · [로그 발췌](../results/directed/x0-simulation-excerpt.txt) · [TC별 CSV](../results/directed/x0-cases.csv)
+[주석 파형](waveforms/x0-annotated.svg) · [원본 파형](waveforms/x0.png) · [로그 발췌](../results/directed/x0-simulation-excerpt.txt) · [TC별 CSV](../results/directed/x0-cases.csv)
 
 ## 3. Boundary Directed Verification
 
@@ -62,7 +62,7 @@ TC03(236,000ps)에서 쓰기 시도 이후 TC04(266,000ps)의 두 읽기 경로�
 
 대표 예시: 0x7FFFFFFF + 1 → 0x80000000, 0xFFFFFFFF + 1 → 0, Immediate -2048 및 +2047, Shift 31 및 Shift 32의 하위 5비트 처리. TC21 SLT와 TC23 SLTU는 동일한 피연산자에 대해 각각 1과 0을 출력했습니다.
 
-[파형](waveforms/signed-unsigned.png) · [로그 발췌](../results/directed/boundary-simulation-excerpt.txt) · [TC별 CSV](../results/directed/boundary-cases.csv)
+[주석 파형](waveforms/signed-unsigned-annotated.svg) · [원본 파형](waveforms/signed-unsigned.png) · [로그 발췌](../results/directed/boundary-simulation-excerpt.txt) · [TC별 CSV](../results/directed/boundary-cases.csv)
 
 ## 4. Mutation Verification
 
