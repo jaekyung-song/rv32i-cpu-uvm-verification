@@ -43,20 +43,20 @@ CPU/APB RTL은 팀 공동 산출물입니다. 전체 CPU를 단독 설계하거�
 
 ```mermaid
 flowchart TD
-    subgraph STIM[Stimulus · UVM Agent]
+    subgraph STIM[UVM stimulus path]
         direction LR
         T[Test] --> S[Sequence] --> Q[Sequencer] --> D[Driver]
     end
-    D -->|Instruction and check_en| IF[rv32i_if]
-    IF -->|Drive| CPU[RV32I CPU DUT]
-    CPU -->|FSM / ALU / register signals| IF
-    IF -->|Sample and publish| M[Monitor]
+    D -->|Instruction and check_en| TX[rv32i_if · drive]
+    TX -->|Instruction input| CPU[RV32I CPU DUT]
+    CPU -->|FSM / ALU / register signals| RX[rv32i_if · observe]
+    RX -->|Sample| M[Monitor]
     M --> SC[Scoreboard]
     M --> C[Functional Coverage]
     M --> K[Directed Checker]
 ```
 
-Driver는 LUI/ADDI로 피연산자를 준비하고 대상 명령어를 입력합니다. Monitor는 EXECUTE 상태의 내부 신호와 다음 상승 에지 이후의 rd 결과를 수집하여 Scoreboard, Coverage 및 Directed Checker로 전달합니다. Directed Checker는 추가 테스트에서만 연결됩니다.
+Driver는 LUI/ADDI로 피연산자를 준비하고 대상 명령어를 입력합니다. Monitor는 EXECUTE 상태의 내부 신호와 다음 상승 에지 이후의 rd 결과를 수집하여 Scoreboard, Coverage 및 Directed Checker로 전달합니다. 구조도의 drive/observe는 동일한 인터페이스의 구동·관측 경로이며, Directed Checker는 추가 테스트에서만 연결됩니다.
 
 | Type | 검증 명령어 |
 | --- | --- |
@@ -69,7 +69,7 @@ Driver는 LUI/ADDI로 피연산자를 준비하고 대상 명령어를 입력합
 | --- | --- |
 | Constrained Random | 명령어·레지스터 조합 및 Shift/Immediate Coverage |
 | x0 Directed | 쓰기 시도 후 실제 두 레지스터 읽기값 확인 |
-| Boundary Directed | Overflow, Immediate 경계, Shift 0/31/32, Signed/Unsigned |
+| Boundary Directed | 32비트 wrap-around, Immediate 경계, Shift 0/31/32, Signed/Unsigned |
 | Mutation | SLT signed → unsigned, SRA arithmetic → logical |
 
 > **핵심 개선:** 원본 TB는 rd=x0일 때 `rd_data`를 0으로 처리합니다. 추가 Checker는 실제 `rf_rd1`, `rf_rd2`와 이후 목적 레지스터의 결과를 검사합니다. Boundary Checker는 고정된 예상 명령어 코드와 연산값을 실제 결과와 비교합니다.
