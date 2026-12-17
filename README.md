@@ -16,6 +16,13 @@
 | **200,000/200,000** PASS | **100%** | **40/40** PASS | **2/2** 검출 |
 | 19종 명령어 | 기존 정의 항목 기준 | x0 6 + 경계값 34 | 선정 오류 2종 기준 |
 
+**핵심 설계 판단:** AI 지원으로 x0 실제 읽기 경로와 고정 예상값 Checker를 보완하고 선정 Mutation 2종의 검출 능력을 확인.
+
+**핵심 코드:** [x0 Checker](enhanced/tb/rv32i_x0_test.svh) · [Boundary Checker](enhanced/tb/rv32i_boundary_test.svh) · [Mutation 생성](scripts/prepare_mutation.py)
+
+**Notion:** [프로젝트 상세 및 PDF](https://app.notion.com/p/4385d7e0a4f0818fbb09cd7f6316c8f2) · [전체 포트폴리오](https://app.notion.com/p/4315d7e0a4f0806fae59e16c27ac04a9)  
+**검증 자료:** [상세 기록](docs/verification.md) · [빌드 가이드](docs/build.md)
+
 ## 1. Contribution
 
 | 구분 | 담당 및 수행 내용 |
