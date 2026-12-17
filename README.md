@@ -20,7 +20,7 @@
 
 **핵심 코드:** [x0 Checker](enhanced/tb/rv32i_x0_test.svh) · [Boundary Checker](enhanced/tb/rv32i_boundary_test.svh) · [Mutation 생성](scripts/prepare_mutation.py)
 
-**Notion:** [프로젝트 상세 및 PDF](https://app.notion.com/p/4385d7e0a4f0818fbb09cd7f6316c8f2) · [전체 포트폴리오](https://app.notion.com/p/4315d7e0a4f0806fae59e16c27ac04a9)  
+**Notion:** [프로젝트 상세 및 PDF](https://slender-abacus-67e.notion.site/4385d7e0a4f0818fbb09cd7f6316c8f2) · [전체 포트폴리오](https://slender-abacus-67e.notion.site/Engineering-Portfolio-4315d7e0a4f0806fae59e16c27ac04a9)  
 **검증 자료:** [상세 기록](docs/verification.md) · [빌드 가이드](docs/build.md)
 
 ## 1. Contribution
